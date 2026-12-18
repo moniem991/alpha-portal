@@ -2925,7 +2925,7 @@
     </div>
 
     <!-- MODAL 5: ONLINE MULTI-DEVICE CLOUD SYNC & PC DEPLOYMENT -->
-    <div id="modal-cloud" onclick="if(event.target===this) closeModal('modal-cloud')" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm overflow-y-auto p-4 sm:p-6">
+    <div id="modal-cloud" onclick="if(event.target===this) closeModal('modal-cloud')" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm overflow-y-auto p-4 sm:p-6">
       <div class="bg-white rounded-2xl max-w-2xl w-full mx-auto my-4 sm:my-8 border border-slate-200 shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
         <div class="bg-forest-900 text-white px-5 py-3.5 flex items-center justify-between border-b-2 border-gold-500 shrink-0">
           <h3 class="text-sm font-bold uppercase tracking-wider">Online Multi-Device Cloud Sync (PC &amp; Team Access)</h3>
@@ -3516,6 +3516,8 @@
           }
         }
       } catch (e) {}
+      // Built-in cloud project: every device connects automatically, no pasting needed.
+      return { config: {"apiKey":"AIzaSyBp7HIt6UfMksN-_BleYwFHVeBlPMNM-1k","authDomain":"alpha-portal-12ef8.firebaseapp.com","projectId":"alpha-portal-12ef8","storageBucket":"alpha-portal-12ef8.firebasestorage.app","messagingSenderId":"1013267768455","appId":"1:1013267768455:web:46d164b546d4f2868c4422"}, isCustom: true };
       if (typeof __firebase_config !== 'undefined' && __firebase_config) {
         return { config: JSON.parse(__firebase_config), isCustom: false };
       }
