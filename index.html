@@ -4980,9 +4980,8 @@
       const target = allTransactions.find(tx => tx.id === id);
       if (!target) return;
 
-      if (BASE_TRANSACTIONS.some(b => b.id === id)) {
-        deletedTxIds.add(id);
-      }
+      // Always record a deletion marker, so seed data, offline copies and the cloud cannot bring it back.
+      deletedTxIds.add(id);
       allTransactions = allTransactions.filter(tx => tx.id !== id);
       saveState();
       applyFilters();
